@@ -7,7 +7,7 @@
 "skins": [
 {
 "custom_id": 50000,
-"base_model_id": 7,
+"base_model_id": 181,
 "name": "punkcustom",
 "version": 1,
 "enabled": true,
@@ -21,7 +21,7 @@
 "vehicles": [
   {
     "custom_id": 51000,
-    "base_model_id": 411,
+    "base_model_id": 550,
     "name": "Custom Vehicle 01",
     "version": 1,
     "enabled": true,
