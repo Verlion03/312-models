@@ -1,0 +1,76 @@
+{
+"manifest_version": 1,
+"protocol_version": 1,
+"server_id": "312-stories",
+
+"models": {
+"skins": [
+{
+"custom_id": 50000,
+"base_model_id": 7,
+"name": "Custom Skin 01",
+"version": 1,
+"enabled": true,
+"files": {
+"dff": "skins/50000/model.dff",
+"txd": "skins/50000/model.txd"
+}
+}
+],
+
+"vehicles": [
+  {
+    "custom_id": 51000,
+    "base_model_id": 411,
+    "name": "Custom Vehicle 01",
+    "version": 1,
+    "enabled": true,
+    "files": {
+      "dff": "vehicles/51000/model.dff",
+      "txd": "vehicles/51000/model.txd",
+      "handling": "vehicles/51000/handling.json"
+    }
+  }
+],
+
+"weapons": [
+  {
+    "custom_id": 52000,
+    "base_model_id": 346,
+    "name": "Custom Weapon 01",
+    "version": 1,
+    "enabled": true,
+    "files": {
+      "dff": "weapons/52000/model.dff",
+      "txd": "weapons/52000/model.txd"
+    }
+  }
+]
+
+},
+
+"sounds": {
+"vehicles": [
+{
+"custom_id": 51000,
+"base_model_id": 411,
+"name": "Custom Vehicle Engine",
+"version": 1,
+"enabled": true,
+"file": "sounds/vehicles/51000/engine.wav"
+}
+],
+
+"weapons": [
+  {
+    "custom_id": 52000,
+    "base_model_id": 346,
+    "name": "Custom Weapon Fire",
+    "version": 1,
+    "enabled": true,
+    "file": "sounds/weapons/52000/fire.wav"
+  }
+]
+
+}
+  }
